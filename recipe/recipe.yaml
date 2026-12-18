@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.15.52"
+  version: "1.15.53"
 
 recipe:
   name: crewai-suite
@@ -17,7 +17,7 @@ outputs:
       version: ${{ version }}
     source:
       - url: https://pypi.org/packages/source/c/crewai_core/crewai_core-${{ version }}.tar.gz
-        sha256: 2e34201dd819a4389c31ed359c48e51a48ddf6627b46b3ca2a97c8e1015ebb81
+        sha256: c809160be7cb0690b2a0196e7d3de81bd6ad02e4d29b746ea19e724280baf8ec
     build:
       noarch: python
       script: |
@@ -58,7 +58,7 @@ outputs:
       version: ${{ version }}
     source:
       - url: https://pypi.org/packages/source/c/crewai_cli/crewai_cli-${{ version }}.tar.gz
-        sha256: 4da2051e2295d45297f1b8fdc1415327aedacd7ec1d230a198dbf5d7cf86e1b5
+        sha256: 8d25ab49936eeae2ff4fd34cc5c47870d0d2001ed84770f082fea26a2b2f0ae4
     build:
       noarch: python
       python:
@@ -111,7 +111,7 @@ outputs:
       version: ${{ version }}
     source:
       - url: https://pypi.org/packages/source/c/crewai/crewai-${{ version }}.tar.gz
-        sha256: 4768f137956a5e585b7113ccb56ff0030af82c51a481045fc10e12bf220dc51f
+        sha256: e4e237fb11a1f69ce280af0f63b4ee56e0d8180ecea1234942c0efce89cd8e6a
     build:
       noarch: python
       python:
@@ -181,7 +181,7 @@ outputs:
       version: ${{ version }}
     source:
       - url: https://pypi.org/packages/source/c/crewai_tools/crewai_tools-${{ version }}.tar.gz
-        sha256: d035d58c2e335e51feed3a9ec1da5b4731a3f49940d2570df9d84c29e2908a10
+        sha256: ce249b25f102dd0c223a646f7270b62dfbde35f555c81861234d89293db9905f
     build:
       noarch: python
       script: |
@@ -221,7 +221,7 @@ outputs:
       version: ${{ version }}
     source:
       - url: https://pypi.org/packages/source/c/crewai-files/crewai_files-${{ version }}.tar.gz
-        sha256: ea8e0e051afefa8d9e61c1c2f057f025b2e466b08d9971f89aab9f2e820fe67b
+        sha256: 127d93e617580aed87a56140e102d6f5c2012b7b4b5409c50ac5db45799173be
     build:
       noarch: python
       script: |
