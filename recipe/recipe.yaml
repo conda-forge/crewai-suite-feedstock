@@ -135,11 +135,9 @@ outputs:
         - opentelemetry-exporter-otlp-proto-http >=1.45.2,<2
         - qdrant-client >=1.14.3,<1.15.0
         - chromadb >=1.5.9,<1.6.0
-        - tokenizers >=0.21,<1
         - python-dotenv >=1.2.2,<2
         - pyjwt >=2.15.0,<3
         - click >=8.1.7,<9
-        - jsonref >=1.1.0,<1.2.0
         - json-repair >=0.60.1,<0.61.0
         - cel-python >=0.5.0,<0.6
         - tomli-w >=1.1.0,<1.2.0
@@ -149,9 +147,7 @@ outputs:
         - httpx >=0.28.1,<0.29.0
         - jinja2 >=3.1.6,<4
         - mcp >=1.30.0,<2
-        - aiosqlite >=0.21.0,<0.22.0
         - pyyaml >=6.0,<7.0
-        - aiofiles >=24.1.0,<24.2.0
         - lancedb >=0.33.0,<1.0.0
     tests:
       - python:
@@ -191,7 +187,6 @@ outputs:
         - pytube >=15.0.0,<15.1.0
         - requests >=2.33.0,<3
         - httpx >=0.28.1,<0.29.0
-        - tiktoken >=0.8.0,<0.13
         - beautifulsoup4 >=4.13.4,<5
         # upstream: soupsieve>=4.0 on python>=3.11.5, >=2.10 otherwise;
         # noarch can't express the marker, so use the lower floor
@@ -229,7 +224,7 @@ outputs:
       run:
         - python >=${{ python_min }},<3.14
         - pillow >=13.0.0
-        - pypdf >=6.21.4,<7
+        - pypdf >=7.2.0,<8
         - python-magic >=0.4.27
         - aiocache >=0.12.3,<0.13.0
         - aiofiles >=24.1.0,<24.2.0
